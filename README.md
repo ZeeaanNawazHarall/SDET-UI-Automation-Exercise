@@ -25,8 +25,8 @@ Below are the test execution results.
 ## 📦 Setup
 
 ```bash
-git clone https://github.com/ZeeaanNawaz/Playwright_Assignment.git
-cd Playwright_Assignment
+git clone https://github.com/ZeeaanNawazHarall/SDET-UI-Automation-Exercise.git
+cd SDET-UI-Automation-Exercise
 npm install
 npx playwright install
 npm test
