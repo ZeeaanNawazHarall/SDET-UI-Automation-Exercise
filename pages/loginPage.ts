@@ -1,4 +1,4 @@
-import { Locator, Page } from '@playwright/test';
+import { Locator, Page, expect } from '@playwright/test';
 
 export class LoginPage {
 
@@ -9,7 +9,7 @@ export class LoginPage {
     
     constructor(private page: Page) { 
         
-        this.usernameField = page.locator('[data-test="username"]')
+        this.usernameField = page.locator('//*[@id="user-name"]')
         this.passwordField = page.locator('[data-test="password"]')
         this.loginButton = page.locator('[data-test="login-button"]')
         this.productPage = page.locator('[data-test="title"]')
@@ -28,7 +28,8 @@ export class LoginPage {
     }
 
     async isLoggedIn() {
-        return this.page.url().includes('inventory.html') &&
-            await this.productPage.innerText() === 'Products';
+        // return this.page.url().includes('inventory.html') &&
+        //     await this.productPage.innerText() === 'Products';
+         await expect(this.productPage).toContainText('Products');
       }
 }

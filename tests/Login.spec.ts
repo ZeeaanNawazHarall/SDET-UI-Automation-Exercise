@@ -8,5 +8,5 @@ import { LoginPage } from '../pages/loginPage';
     await login.gotoLoginPage();
     await login.login('standard_user', 'secret_sauce');
 
-    expect(await login.isLoggedIn()).toBe(true);
+    await login.isLoggedIn();
   });

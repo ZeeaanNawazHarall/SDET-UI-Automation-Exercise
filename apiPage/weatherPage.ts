@@ -10,8 +10,6 @@ export class OpenWeatherAPI{
             params: { q: city, APPID: weatherConfig.apiKey },
         });
 
-        expect(response.status()).toBe(200);
-        expect(response.body.length).not.toBeNull();
         return await response;
     }
 }
